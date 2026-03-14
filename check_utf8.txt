@@ -1,0 +1,87 @@
+﻿
+> svelte@0.0.1 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+Loading svelte-check in workspace: d:\Code\Svelte
+Getting Svelte diagnostics...
+
+d:\Code\Svelte\[32msrc\lib\components\About.svelte[39m:88:3
+[33mWarn[39m: Also define the standard property 'background-clip' for compatibility (css)
+[36m		background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+		[35m-webkit-background-clip[36m: text;
+		-webkit-text-fill-color: transparent;[39m
+
+d:\Code\Svelte\[32msrc\lib\components\About.svelte[39m:8:47
+[31mError[39m: Argument of type '{ threshold: number; }' is not assignable to parameter of type '{ threshold: number; rootMargin: string; }'.
+  Property 'rootMargin' is missing in type '{ threshold: number; }' but required in type '{ threshold: number; rootMargin: string; }'. (ts)
+[36m
+<section id="about" class="about" use:inView={[35m{ threshold: 0.2 }[36m} onenter={() => visible = true}>
+	<div class="container">[39m
+
+d:\Code\Svelte\[32msrc\lib\components\About.svelte[39m:8:67
+[31mError[39m: Object literal may only specify known properties, and '"onenter"' does not exist in type 'Omit<HTMLAttributes<HTMLElement>, never> & HTMLAttributes<any>'. (ts)
+[36m
+<section id="about" class="about" use:inView={{ threshold: 0.2 }} [35monenter[36m={() => visible = true}>
+	<div class="container">[39m
+
+d:\Code\Svelte\[32msrc\lib\components\Contact.svelte[39m:8:51
+[31mError[39m: Argument of type '{ threshold: number; }' is not assignable to parameter of type '{ threshold: number; rootMargin: string; }'.
+  Property 'rootMargin' is missing in type '{ threshold: number; }' but required in type '{ threshold: number; rootMargin: string; }'. (ts)
+[36m
+<section id="contact" class="contact" use:inView={[35m{ threshold: 0.3 }[36m} onenter={() => visible = true}>
+	<div class="container">[39m
+
+d:\Code\Svelte\[32msrc\lib\components\Contact.svelte[39m:8:71
+[31mError[39m: Object literal may only specify known properties, and '"onenter"' does not exist in type 'Omit<HTMLAttributes<HTMLElement>, never> & HTMLAttributes<any>'. (ts)
+[36m
+<section id="contact" class="contact" use:inView={{ threshold: 0.3 }} [35monenter[36m={() => visible = true}>
+	<div class="container">[39m
+
+d:\Code\Svelte\[32msrc\lib\components\Experience.svelte[39m:25:57
+[31mError[39m: Argument of type '{ threshold: number; }' is not assignable to parameter of type '{ threshold: number; rootMargin: string; }'.
+  Property 'rootMargin' is missing in type '{ threshold: number; }' but required in type '{ threshold: number; rootMargin: string; }'. (ts)
+[36m
+<section id="experience" class="experience" use:inView={[35m{ threshold: 0.2 }[36m} onenter={() => visible = true}>
+	<div class="container">[39m
+
+d:\Code\Svelte\[32msrc\lib\components\Experience.svelte[39m:25:77
+[31mError[39m: Object literal may only specify known properties, and '"onenter"' does not exist in type 'Omit<HTMLAttributes<HTMLElement>, never> & HTMLAttributes<any>'. (ts)
+[36m
+<section id="experience" class="experience" use:inView={{ threshold: 0.2 }} [35monenter[36m={() => visible = true}>
+	<div class="container">[39m
+
+d:\Code\Svelte\[32msrc\lib\components\Hero.svelte[39m:8:43
+[31mError[39m: Object literal may only specify known properties, and '"onenter"' does not exist in type 'Omit<HTMLAttributes<HTMLElement>, never> & HTMLAttributes<any>'. (ts)
+[36m
+<section id="top" class="hero" use:inView [35monenter[36m={() => visible = true}>
+	<div class="container hero-content">[39m
+
+d:\Code\Svelte\[32msrc\lib\components\Projects.svelte[39m:47:53
+[31mError[39m: Argument of type '{ threshold: number; }' is not assignable to parameter of type '{ threshold: number; rootMargin: string; }'.
+  Property 'rootMargin' is missing in type '{ threshold: number; }' but required in type '{ threshold: number; rootMargin: string; }'. (ts)
+[36m
+<section id="projects" class="projects" use:inView={[35m{ threshold: 0.1 }[36m} onenter={() => visible = true}>
+	<div class="container">[39m
+
+d:\Code\Svelte\[32msrc\lib\components\Projects.svelte[39m:47:73
+[31mError[39m: Object literal may only specify known properties, and '"onenter"' does not exist in type 'Omit<HTMLAttributes<HTMLElement>, never> & HTMLAttributes<any>'. (ts)
+[36m
+<section id="projects" class="projects" use:inView={{ threshold: 0.1 }} [35monenter[36m={() => visible = true}>
+	<div class="container">[39m
+
+d:\Code\Svelte\[32msrc\lib\components\Skills.svelte[39m:15:49
+[31mError[39m: Argument of type '{ threshold: number; }' is not assignable to parameter of type '{ threshold: number; rootMargin: string; }'.
+  Property 'rootMargin' is missing in type '{ threshold: number; }' but required in type '{ threshold: number; rootMargin: string; }'. (ts)
+[36m
+<section id="skills" class="skills" use:inView={[35m{ threshold: 0.2 }[36m} onenter={() => visible = true}>
+	<div class="container">[39m
+
+d:\Code\Svelte\[32msrc\lib\components\Skills.svelte[39m:15:69
+[31mError[39m: Object literal may only specify known properties, and '"onenter"' does not exist in type 'Omit<HTMLAttributes<HTMLElement>, never> & HTMLAttributes<any>'. (ts)
+[36m
+<section id="skills" class="skills" use:inView={{ threshold: 0.2 }} [35monenter[36m={() => visible = true}>
+	<div class="container">[39m
+
+====================================
+[31msvelte-check found 11 errors and 1 warning in 6 files
+[39m
